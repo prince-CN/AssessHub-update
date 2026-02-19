@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://princesulekhiya-code.github.io/AssessHub-2",
+  "homepage": "https://prince-CN.github.io/AssessHub-update",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
