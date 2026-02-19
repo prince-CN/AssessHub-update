@@ -1,5 +1,0 @@
-app:
-  ai:
-    gemini:
-      api-key: AIzaSyDqx3x5XLFtu9WHeiCuJ1kik1M9ZSuguoM
-      model: auto
