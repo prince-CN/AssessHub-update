@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://blazebomb.github.io/AssessHub",
+  "homepage": "https://princesulekhiya-code.github.io/AssessHub-2",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
